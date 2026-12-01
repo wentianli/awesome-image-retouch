@@ -1,6 +1,7 @@
 A list of papers on photography guidance and image retouching. Focus on agentic or VLM-powered works.
 
 ## Image Retouching
+- `[2026]` JarvisAura: Towards a Multimodal Aesthetic Agent for Photographic Reference Grading [[paper]](https://arxiv.org/abs/2611.32299)
 - `[2026]` FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching [[paper]](https://arxiv.org/abs/2609.35673)
 - `[ACM MM 2026]` PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning [[paper]](https://arxiv.org/abs/2609.24768)
 - `[ECCV 2026]` Dotting the Eye: An Intent-Driven Image Retouching Agent for Visual Focus Enhancement [[paper]](https://arxiv.org/abs/2609.01148) [[code]](https://github.com/DragonisCV/EyeControl)
@@ -20,8 +21,10 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 - `[AAAI 2025]` RetouchGPT: LLM-based Interactive High-Fidelity Face Retouching via Imperfection Prompting [[paper]](https://doi.org/10.1609/aaai.v39i9.32980) [[code]](https://github.com/Davidcoach/RetouchGPT)
 
 ## Image Cropping & Composition
+- `[2026]` ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair [[paper]](https://arxiv.org/abs/2611.37640)
+- `[2026]` PhotoGuider: Composition-Aware Cropping and 360° View Framing with Explainable Photographic Assessments [[paper]](https://arxiv.org/abs/2611.02897) [[project page]](https://ntuneillee.github.io/research/photoguider/)
 - `[2026]` FrameLite: Decision-Oriented Aesthetic Cropping with a Compact Vision-Language Model [[paper]](https://arxiv.org/abs/2610.17639) [[code]](https://github.com/JianzeLi-114/FrameLite)
-- `[2026]` COMEX: A Composition-Grounded Benchmark and Learning Framework for Explainable Aesthetic Image Cropping [[paper]](https://arxiv.org/abs/2608.07570)
+- `[ACM MM 2026]` COMEX: A Composition-Grounded Benchmark and Learning Framework for Explainable Aesthetic Image Cropping [[paper]](https://arxiv.org/abs/2608.07570)
 - `[2026]` ShotCrop³: Cropping Human-Centric Images into Cinematic Triple-Shot Compositions [[paper]](https://arxiv.org/abs/2606.05635)
 - `[CVPR 2025]` Cropper: Vision-Language Model for Image Cropping through In-Context Learning [[paper]](https://arxiv.org/abs/2408.07790)
 - `[ACM MM 2025]` InstructCrop: Teaching Multimodal Large Language Models to Crop Aesthetic Images [[paper]](https://dl.acm.org/doi/10.1145/3746027.3754931) [[code]](https://github.com/sxfly99/InstructCrop)
@@ -44,6 +47,8 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 - `[NeurIPS 2025]` Photography Perspective Composition: Towards Aesthetic Perspective Recommendation [[paper]](https://arxiv.org/abs/2505.20655) [[code]](https://github.com/vivoCameraResearch/PPC-Official)
 
 ## Virtual Photography
+- `[2026]` SimShoot: Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators [[paper]](https://arxiv.org/abs/2611.37825) [[code]](https://github.com/shenouy03/SimShoot) [[project page]](https://shenouy03.github.io/simshoot/)
+- `[NeurIPS 2026]` ViewRec3D: Learning to Recommend 3D Viewpoints for AI Photography [[paper]](https://czzhang2026.github.io/ViewRec3D/ViewRec3D.pdf) [[code]](https://github.com/czZhang2026/ViewRec3D) [[project page]](https://czzhang2026.github.io/ViewRec3D/)
 - `[2026]` Before the Shutter: Aesthetic and Actionable Portrait Photography Planning in 3D Scenes [[paper]](https://arxiv.org/abs/2605.30318)
 - `[NeurIPS 2026]` PhotoFlow: Agentic 3D Virtual Photography Missions [[paper]](https://arxiv.org/abs/2605.23771) [[code]](https://github.com/Visionary-Laboratory/PhotoFlow)
 - `[CVPR 2026]` Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field [[paper]](https://arxiv.org/abs/2602.20363) [[project page]](https://sheyangtang.com/aesthetic-field/)
