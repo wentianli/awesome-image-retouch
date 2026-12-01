@@ -2,6 +2,7 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 
 ## Image Retouching
 - `[2026]` JarvisAura: Towards a Multimodal Aesthetic Agent for Photographic Reference Grading [[paper]](https://arxiv.org/abs/2611.32299)
+- `[EMNLP 2026]` AdaRetouch: An Interleaved Vision-Language Agent for Adaptive Multi-Turn Image Retouching [[paper]](https://doi.org/10.18653/2026.emnlp-main.1565)
 - `[2026]` FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching [[paper]](https://arxiv.org/abs/2609.35673)
 - `[ACM MM 2026]` PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning [[paper]](https://arxiv.org/abs/2609.24768)
 - `[ECCV 2026]` Dotting the Eye: An Intent-Driven Image Retouching Agent for Visual Focus Enhancement [[paper]](https://arxiv.org/abs/2609.01148) [[code]](https://github.com/DragonisCV/EyeControl)
@@ -39,6 +40,8 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 - `[CVPR 2025]` JarvisIR: Elevating Autonomous Driving Perception with Intelligent Image Restoration [[paper]](https://arxiv.org/abs/2504.04158) [[code]](https://github.com/LYL1015/JarvisIR) [[project page]](https://cvpr2025-jarvisir.github.io/)
 
 ## Photography Guidance & Composition
+- `[SIGGRAPH Asia 2026]` SNAP: 3D Portrait Pose Recommendation via Parametric Flow Matching [[paper]](https://doi.org/10.1145/3829340.3842294)
+- `[ACM TOG 2026]` PhotoMaster: Learning Holistic Capture-Time Decisions for Guided Photography Reshooting [[paper]](https://doi.org/10.1145/3842543)
 - `[2026]` GeoComposer: Geometry-Grounded Photographic Composition Instruction [[paper]](https://arxiv.org/abs/2609.26620)
 - `[2026]` ShutterMuse: Capture-Time Photography Guidance with MLLMs [[paper]](https://arxiv.org/abs/2606.25763) [[project page]](https://lijayutnt.github.io/ShutterMuse/)
 - `[CVPR 2026]` Venus: Benchmarking and Empowering Multimodal Large Language Models for Aesthetic Guidance and Cropping [[paper]](https://arxiv.org/abs/2602.23980) [[code]](https://github.com/PKU-ICST-MIPL/Venus_CVPR2026)
@@ -48,6 +51,7 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 
 ## Virtual Photography
 - `[2026]` SimShoot: Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators [[paper]](https://arxiv.org/abs/2611.37825) [[code]](https://github.com/shenouy03/SimShoot) [[project page]](https://shenouy03.github.io/simshoot/)
+- `[ACM MM 2026]` ScapePhotographer: Efficient View Selection for High-Quality Photography in Unlabeled 3D Landscape Scenes [[paper]](https://doi.org/10.1145/3767308.3834904)
 - `[NeurIPS 2026]` ViewRec3D: Learning to Recommend 3D Viewpoints for AI Photography [[paper]](https://czzhang2026.github.io/ViewRec3D/ViewRec3D.pdf) [[code]](https://github.com/czZhang2026/ViewRec3D) [[project page]](https://czzhang2026.github.io/ViewRec3D/)
 - `[2026]` Before the Shutter: Aesthetic and Actionable Portrait Photography Planning in 3D Scenes [[paper]](https://arxiv.org/abs/2605.30318)
 - `[NeurIPS 2026]` PhotoFlow: Agentic 3D Virtual Photography Missions [[paper]](https://arxiv.org/abs/2605.23771) [[code]](https://github.com/Visionary-Laboratory/PhotoFlow)
