@@ -40,6 +40,7 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 - `[CVPR 2025]` JarvisIR: Elevating Autonomous Driving Perception with Intelligent Image Restoration [[paper]](https://arxiv.org/abs/2504.04158) [[code]](https://github.com/LYL1015/JarvisIR) [[project page]](https://cvpr2025-jarvisir.github.io/)
 
 ## Photography Guidance & Composition
+- `[2026]` From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography (PortraitGuide) [[paper]](https://arxiv.org/abs/2612.00832) [[code]](https://github.com/yzc-ippl/PortraitBench)
 - `[SIGGRAPH Asia 2026]` SNAP: 3D Portrait Pose Recommendation via Parametric Flow Matching [[paper]](https://doi.org/10.1145/3829340.3842294)
 - `[ACM TOG 2026]` PhotoMaster: Learning Holistic Capture-Time Decisions for Guided Photography Reshooting [[paper]](https://doi.org/10.1145/3842543)
 - `[2026]` GeoComposer: Geometry-Grounded Photographic Composition Instruction [[paper]](https://arxiv.org/abs/2609.26620)
@@ -58,7 +59,11 @@ A list of papers on photography guidance and image retouching. Focus on agentic 
 - `[CVPR 2026]` Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field [[paper]](https://arxiv.org/abs/2602.20363) [[project page]](https://sheyangtang.com/aesthetic-field/)
 
 ## Robotic Photography
+- `[2026]` EZCAM: Data, Benchmark, and Policy for Embodied Photography [[paper]](https://arxiv.org/abs/2611.40699) [[code]](https://github.com/SHAILAB-IPEC/EZCAM) [[project page]](https://openfly.art/)
+- `[VCIP 2026]` Robotic Photography System based on Vision-Language-Action Model (RoboPhoto-VLA) [[paper]](https://arxiv.org/abs/2610.26287)
 - `[ICRA 2026]` PhotoAgent: A Robotic Photographer with Spatial and Aesthetic Understanding [[paper]](https://arxiv.org/abs/2603.22796) [[code]](https://github.com/bigsawman/PhotoAgent)
+- `[2026]` Autonomous Robotic Photography as a Creative Urban Service (LEAP) [[paper]](https://doi.org/10.21203/rs.3.rs-11118236/v1)
+- `[Robot Learning 2026]` FotoBot: An Embodied AI Photography Robot System, Its Design, Prototyping and Application [[paper]](https://doi.org/10.55092/rl20260019)
 
 ## Video Color Grading
 - `[2026]` LumiVideo: An Intelligent Agentic System for Video Color Grading [[paper]](https://arxiv.org/abs/2604.02409) [[project page]](https://eurekaarrow.github.io/LumiVideo/)
